@@ -1,0 +1,1 @@
+export { pagespeedapiDescription } from './pagespeedapi';
